@@ -9,9 +9,7 @@ Welcome to the Enhanced Async Action Plugin wiki! Check navigation on right side
 
 ## Installation
 
-1. Download source code archive
-* Latest development version: From main page `Clone -> Download ZIP` menu.
-* Marketplace version (may be a bit out of date): From `Releases` page.
+1. Download source code archive from main page `Clone -> Download ZIP` menu.
 2. Unpack the contents into "YourProjectFolder/Plugins/"
 3. Activate plugin in editor `Plugins` menu
 
