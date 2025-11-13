@@ -4,7 +4,13 @@ Welcome to the Enhanced Async Action Plugin wiki! Check navigation on right side
 
 ## Overview & Features
 
-The plugin implements lambda-like capture feature for Blueprint Async Actions.
+The plugin implements lambda-like capture feature for Blueprint Async Actions in Blueprint Graph.
+
+Any node inheriting `UBlueprintAsyncActionBase` can use custom graph node if it satisfies following conditions:
+
+- Delegate has a mandatory `const UObject*` parameter that will be used to access proxy from generated Custom Event
+- Class has metadata `HasAsyncContext` set to context parameter
+- Delegate invocation will pass `this` to context parameter
 
 
 ## Installation
