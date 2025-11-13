@@ -8,7 +8,7 @@ The plugin implements lambda-like capture feature for Blueprint Async Actions in
 
 Any node inheriting `UBlueprintAsyncActionBase` can use custom graph node if it satisfies following conditions:
 
-- Delegate has a mandatory `const UObject*` parameter that will be used to access proxy from generated Custom Event
+- Delegate has a mandatory `const UObject*` parameter
 - Class has metadata `HasAsyncContext` set to context parameter
 - Delegate invocation will pass `this` to context parameter
 
