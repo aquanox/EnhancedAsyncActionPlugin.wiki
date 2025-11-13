@@ -1,4 +1,4 @@
-# Enhanced Async Action Plugin
+## Enhanced Async Action Plugin
 
 Welcome to the Enhanced Async Action Plugin wiki! Check navigation on right side.
 
