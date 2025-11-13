@@ -4,7 +4,7 @@ Welcome to the Enhanced Async Action Plugin wiki! Check navigation on right side
 
 ## Overview & Features
 
-
+The plugin implements lambda-like capture feature for Blueprint Async Actions.
 
 
 ## Installation
@@ -12,6 +12,16 @@ Welcome to the Enhanced Async Action Plugin wiki! Check navigation on right side
 1. Download source code archive from main page `Clone -> Download ZIP` menu.
 2. Unpack the contents into "YourProjectFolder/Plugins/"
 3. Activate plugin in editor `Plugins` menu
+
+## Unreal Engine Support
+
+This plugin currently in development, based on UE 5.5 and forward-compatible (can use in newer than 5.5 engines).
+
+It is possible to backport to older 5.x engine with following changes:
+- Adding StructUtils plugin dependency
+- Update includes of StructUtils headers
+- Comment or remove functions unsupported by `FInstancedPropertyBag`
+- Backport `Misc/DefinePrivateMemberPtr.h` of UE 5.5 required for accessing private variables
 
 ## Contacts 
 
