@@ -10,7 +10,7 @@ This plugin tries to solve lack of context data when using blueprint async nodes
 
 Blueprints have two primary async node types - `Async Actions` and `Latent Actions`. Both currently supported by plugin.
 
-### Blueprint Async Actions
+### Async Actions
 
 Any node inheriting `UBlueprintAsyncActionBase` can use custom graph node if it satisfies following conditions:
 
@@ -20,7 +20,7 @@ Any node inheriting `UBlueprintAsyncActionBase` can use custom graph node if it 
 
 Refer to examples in [EAADemoAsyncAction.h](https://github.com/aquanox/EnhancedAsyncActionPlugin/blob/main/Source/EnhancedAsyncActionTests/EAADemoAsyncAction.h) and [EAADemoAsyncAction.cpp](https://github.com/aquanox/EnhancedAsyncActionPlugin/blob/main/Source/EnhancedAsyncActionTests/EAADemoAsyncAction.cpp)
 
-### Blueprint Latent Actions
+### Latent Actions
 
 Any latent function can use custom graph node if it satisfies following conditions:
 
